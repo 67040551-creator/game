@@ -1,0 +1,6 @@
+{
+  "name": "1 ใน 65 ล้าน",
+  "description": "เกมจำลองชีวิตคนไทยภาพพิกเซล 8-bit สุ่มเกิดจาก 77 จังหวัดตามสัดส่วนประชากรจริง ใช้ชีวิตผ่านวัยเรียน การทำงาน ครอบครัว และวาระสุดท้าย พร้อมระบบบุญ-บาปและเกิดใหม่",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
